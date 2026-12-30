@@ -22,6 +22,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Test deployment gates and rollback (no credentials)
+        run: |
+          bash -n deploy/install.sh
+          python3 -B deploy/test_release.py
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:

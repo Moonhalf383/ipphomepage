@@ -1,0 +1,9 @@
+[Unit]
+Description=Deploy latest CI-approved I++ main commit
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/iplusplus-deploy
+TimeoutStartSec=20min

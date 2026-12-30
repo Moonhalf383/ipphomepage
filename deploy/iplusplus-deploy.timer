@@ -1,0 +1,10 @@
+[Unit]
+Description=Check I++ main for releases every three minutes
+
+[Timer]
+OnBootSec=90s
+OnUnitInactiveSec=3min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

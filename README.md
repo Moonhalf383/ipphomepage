@@ -80,6 +80,8 @@ npm audit
 
 ## 部署到 iplusplus.club
 
+cannedberry 使用 [GitHub Actions + systemd 自动发布](deploy/README.md)。以下为另一种独立部署方案。
+
 提供单机 **Docker Compose + Caddy 自动 HTTPS + SQLite 持久卷**。这是部署配置，不表示域名、DNS 或服务器已被配置。
 
 1. 将域名 A/AAAA 记录指向部署机器；有 AAAA 时应确保 IPv6 真正可达。
